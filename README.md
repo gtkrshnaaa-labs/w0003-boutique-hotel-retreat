@@ -107,4 +107,5 @@ w0003-boutique-hotel-retreat/
 
 ## Design Direction
 
-Warm minimal soft sage: canvas `#fbfaf6`, accent `#56664d`, primary button `#252724`. Display headings use `'Fraunces', Georgia, 'Times New Roman', serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Quiet luxury arched editorial: centered wordmark, full centered hero with arch image, pill navigation, two-column arched room cards, dark olive visit block, and folio-style drawer. Bespoke stylesheet: `src/styles/site.css`.
+
