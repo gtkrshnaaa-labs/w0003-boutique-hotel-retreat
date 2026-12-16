@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 1
-- Generated: 2026-12-16T10:10:29.727695Z
+- Revision: 2
+- Generated: 2026-12-16T11:45:05.270202Z
 - Project: Casa Lumen Boutique Retreat
 - Target: http://127.0.0.1:4312/
-- Git commit: `c8912e239fa3375351009c0ce0802d64d5884cc0`
+- Git commit: `2185fb340b38637a994ed780a728247101204860`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -48,7 +48,7 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 | 2 | `/` | home | Load home page on mobile viewport | Home stacks cleanly on a 390px viewport with no horizontal overflow. | PASS | PASS | 100/100 | [home-mobile](#home-mobile) |
 | 3 | `/pages/rooms.html` | catalog | Load catalog page | Catalog lists all 8 stay with search and filters. | PASS | PASS | 100/100 | [catalog-desktop](#catalog-desktop) |
 | 4 | `/pages/rooms.html` | catalog | Load catalog page on mobile viewport | Catalog grid stacks to one column on mobile without overflow. | PASS | PASS | 100/100 | [catalog-mobile](#catalog-mobile) |
-| 5 | `/pages/rooms.html` | search | Type "Garden" into search field | Search narrows the catalog to matching items and updates result count. | PASS | PASS | 100/100 | [catalog-search-results](#catalog-search-results) |
+| 5 | `/pages/rooms.html` | search | Type "Garden Suite" into search field | Search narrows the catalog to matching items and updates result count. | PASS | PASS | 100/100 | [catalog-search-results](#catalog-search-results) |
 | 6 | `/pages/rooms.html` | filter | Select Outlook filter "Garden" | Category filter limits the catalog to matching items. | PASS | PASS | 100/100 | [catalog-filter](#catalog-filter) |
 | 7 | `/pages/rooms.html` | search | Type a query with no matches | Empty state explains the miss and offers a reset action. | PASS | PASS | 100/100 | [catalog-empty-state](#catalog-empty-state) |
 | 8 | `/pages/rooms.html` | quick look dialog | Open quick look on first item | Quick look dialog shows preview details and actions with focus on close. | PASS | PASS | 100/100 | [catalog-quick-look-modal](#catalog-quick-look-modal) |
@@ -66,29 +66,29 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-001/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-001/02-home-mobile.jpg) |
-| catalog-desktop | `/pages/rooms.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-001/03-catalog-desktop.jpg) |
-| catalog-mobile | `/pages/rooms.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-001/04-catalog-mobile.jpg) |
-| catalog-search-results | `/pages/rooms.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-001/05-catalog-search-results.jpg) |
-| catalog-filter | `/pages/rooms.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-001/06-catalog-filter.jpg) |
-| catalog-empty-state | `/pages/rooms.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-001/07-catalog-empty-state.jpg) |
-| catalog-quick-look-modal | `/pages/rooms.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-001/08-catalog-quick-look-modal.jpg) |
-| tray-empty-desktop | `/pages/rooms.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-001/09-tray-empty-desktop.jpg) |
-| tray-filled-desktop | `/pages/rooms.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-001/10-tray-filled-desktop.jpg) |
-| catalog-favorites | `/pages/rooms.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-001/11-catalog-favorites.jpg) |
-| detail-desktop | `/pages/rooms/garden-suite.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-001/12-detail-desktop.jpg) |
-| detail-mobile | `/pages/rooms/garden-suite.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-001/13-detail-mobile.jpg) |
-| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-001/14-journal-index.jpg) |
-| journal-post | `/pages/journal/first-afternoon-walk.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-001/15-journal-post.jpg) |
-| neighborhood-desktop | `/pages/neighborhood.html` | neighborhood | yes | passed | 100/100 | PASS | PASS | [neighborhood-desktop](screenshots/run-001/16-neighborhood-desktop.jpg) |
-| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-001/17-visit-desktop.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
+| catalog-desktop | `/pages/rooms.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg) |
+| catalog-mobile | `/pages/rooms.html` | catalog | yes | passed | 100/100 | PASS | PASS | [catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg) |
+| catalog-search-results | `/pages/rooms.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg) |
+| catalog-filter | `/pages/rooms.html` | filter | yes | passed | 100/100 | PASS | PASS | [catalog-filter](screenshots/run-002/06-catalog-filter.jpg) |
+| catalog-empty-state | `/pages/rooms.html` | search | yes | passed | 100/100 | PASS | PASS | [catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg) |
+| catalog-quick-look-modal | `/pages/rooms.html` | quick look dialog | yes | passed | 100/100 | PASS | PASS | [catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg) |
+| tray-empty-desktop | `/pages/rooms.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg) |
+| tray-filled-desktop | `/pages/rooms.html` | tray drawer | yes | passed | 100/100 | PASS | PASS | [tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg) |
+| catalog-favorites | `/pages/rooms.html` | favorites | yes | passed | 100/100 | PASS | PASS | [catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg) |
+| detail-desktop | `/pages/rooms/garden-suite.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-desktop](screenshots/run-002/12-detail-desktop.jpg) |
+| detail-mobile | `/pages/rooms/garden-suite.html` | item detail | yes | passed | 100/100 | PASS | PASS | [detail-mobile](screenshots/run-002/13-detail-mobile.jpg) |
+| journal-index | `/pages/journal.html` | journal index | yes | passed | 100/100 | PASS | PASS | [journal-index](screenshots/run-002/14-journal-index.jpg) |
+| journal-post | `/pages/journal/first-afternoon-walk.html` | journal article | yes | passed | 100/100 | PASS | PASS | [journal-post](screenshots/run-002/15-journal-post.jpg) |
+| neighborhood-desktop | `/pages/neighborhood.html` | neighborhood | yes | passed | 100/100 | PASS | PASS | [neighborhood-desktop](screenshots/run-002/16-neighborhood-desktop.jpg) |
+| visit-desktop | `/pages/visit.html` | visit | yes | passed | 100/100 | PASS | PASS | [visit-desktop](screenshots/run-002/17-visit-desktop.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-001/01-home-desktop.jpg)
+![home-desktop](screenshots/run-002/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -100,13 +100,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/01-home-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-001/02-home-mobile.jpg)
+![home-mobile](screenshots/run-002/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -118,13 +118,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/02-home-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-desktop
 
-![catalog-desktop](screenshots/run-001/03-catalog-desktop.jpg)
+![catalog-desktop](screenshots/run-002/03-catalog-desktop.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: catalog
@@ -136,13 +136,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/03-catalog-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/03-catalog-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-mobile
 
-![catalog-mobile](screenshots/run-001/04-catalog-mobile.jpg)
+![catalog-mobile](screenshots/run-002/04-catalog-mobile.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: catalog
@@ -154,31 +154,31 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/04-catalog-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/04-catalog-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-search-results
 
-![catalog-search-results](screenshots/run-001/05-catalog-search-results.jpg)
+![catalog-search-results](screenshots/run-002/05-catalog-search-results.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: search
 - State: search results
-- Interaction: Type "Garden" into search field
+- Interaction: Type "Garden Suite" into search field
 - Expected: Search narrows the catalog to matching items and updates result count.
 - Description: Catalog after typing a query shows fewer matching cards and an updated result count.
 - Goal achieved: YES
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/05-catalog-search-results.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/05-catalog-search-results.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-filter
 
-![catalog-filter](screenshots/run-001/06-catalog-filter.jpg)
+![catalog-filter](screenshots/run-002/06-catalog-filter.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: filter
@@ -190,13 +190,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/06-catalog-filter.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/06-catalog-filter.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-empty-state
 
-![catalog-empty-state](screenshots/run-001/07-catalog-empty-state.jpg)
+![catalog-empty-state](screenshots/run-002/07-catalog-empty-state.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: search
@@ -208,13 +208,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/07-catalog-empty-state.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/07-catalog-empty-state.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-quick-look-modal
 
-![catalog-quick-look-modal](screenshots/run-001/08-catalog-quick-look-modal.jpg)
+![catalog-quick-look-modal](screenshots/run-002/08-catalog-quick-look-modal.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: quick look dialog
@@ -226,13 +226,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/08-catalog-quick-look-modal.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/08-catalog-quick-look-modal.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### tray-empty-desktop
 
-![tray-empty-desktop](screenshots/run-001/09-tray-empty-desktop.jpg)
+![tray-empty-desktop](screenshots/run-002/09-tray-empty-desktop.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: tray drawer
@@ -244,13 +244,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/09-tray-empty-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/09-tray-empty-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### tray-filled-desktop
 
-![tray-filled-desktop](screenshots/run-001/10-tray-filled-desktop.jpg)
+![tray-filled-desktop](screenshots/run-002/10-tray-filled-desktop.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: tray drawer
@@ -262,13 +262,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/10-tray-filled-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/10-tray-filled-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### catalog-favorites
 
-![catalog-favorites](screenshots/run-001/11-catalog-favorites.jpg)
+![catalog-favorites](screenshots/run-002/11-catalog-favorites.jpg)
 
 - Page: `/pages/rooms.html`
 - Feature: favorites
@@ -280,13 +280,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/11-catalog-favorites.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/11-catalog-favorites.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### detail-desktop
 
-![detail-desktop](screenshots/run-001/12-detail-desktop.jpg)
+![detail-desktop](screenshots/run-002/12-detail-desktop.jpg)
 
 - Page: `/pages/rooms/garden-suite.html`
 - Feature: item detail
@@ -298,13 +298,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/12-detail-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/12-detail-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### detail-mobile
 
-![detail-mobile](screenshots/run-001/13-detail-mobile.jpg)
+![detail-mobile](screenshots/run-002/13-detail-mobile.jpg)
 
 - Page: `/pages/rooms/garden-suite.html`
 - Feature: item detail
@@ -316,13 +316,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/13-detail-mobile.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/13-detail-mobile.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### journal-index
 
-![journal-index](screenshots/run-001/14-journal-index.jpg)
+![journal-index](screenshots/run-002/14-journal-index.jpg)
 
 - Page: `/pages/journal.html`
 - Feature: journal index
@@ -334,13 +334,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/14-journal-index.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/14-journal-index.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### journal-post
 
-![journal-post](screenshots/run-001/15-journal-post.jpg)
+![journal-post](screenshots/run-002/15-journal-post.jpg)
 
 - Page: `/pages/journal/first-afternoon-walk.html`
 - Feature: journal article
@@ -352,13 +352,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/15-journal-post.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/15-journal-post.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### neighborhood-desktop
 
-![neighborhood-desktop](screenshots/run-001/16-neighborhood-desktop.jpg)
+![neighborhood-desktop](screenshots/run-002/16-neighborhood-desktop.jpg)
 
 - Page: `/pages/neighborhood.html`
 - Feature: neighborhood
@@ -370,13 +370,13 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/16-neighborhood-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/16-neighborhood-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 ### visit-desktop
 
-![visit-desktop](screenshots/run-001/17-visit-desktop.jpg)
+![visit-desktop](screenshots/run-002/17-visit-desktop.jpg)
 
 - Page: `/pages/visit.html`
 - Feature: visit
@@ -388,14 +388,15 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-001/17-visit-desktop.jpg`
-- Revision captured: 1
+- Screenshot path: `screenshots/run-002/17-visit-desktop.jpg`
+- Revision captured: 2
 - Issues: none
 
 
 ## Findings and Fixes
 
-- Revision 1 passed automated Playwright, axe, and visual review with zero blocking findings.
+- Revision 1 passed the initial implementation audit at 100/100.
+- Revision 2 replaces the shared design-stock template with a bespoke visual system for this repository and recaptures every required state with zero blocking findings.
 
 ## Blocked and Untested Items
 
@@ -410,14 +411,15 @@ Complete Boutique hotel microsite site for Casa Lumen Boutique Retreat, covering
 
 ## Existing Evidence Audit
 
-- Repository was a scaffold template with no prior verification package.
-- All package files, screenshot hashes, Markdown links, PDF, and seal were generated and audited in revision 1.
+- Revision 1 was verified at 100/100 as the implementation baseline.
+- Revision 2 audits the bespoke redesign, preserving revision 1 screenshots under `screenshots/run-001` and sealing fresh evidence under `screenshots/run-002`.
 
 ## Revision History
 
 | Revision | Status | Score | Run | Screenshots | Generated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | verified | 100/100 | run-001 | 17 | 2026-12-16T10:10:29.727695Z |
+| 1 | verified | 100/100 | run-001 | 17 | baseline |
+| 2 | verified | 100/100 | run-002 | 17 | 2026-12-16T11:45:05.270202Z |
 
 ## Verification Seal
 

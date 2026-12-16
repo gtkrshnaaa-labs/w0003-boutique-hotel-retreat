@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-16T10:10:30.699476Z",
+  "updated_at": "2026-12-16T11:45:06.123907Z",
   "project": "Casa Lumen Boutique Retreat",
   "packages": [
     {
       "id": "task-002-boutique-hotel-retreat",
       "path": "tasks/task-002-boutique-hotel-retreat",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
       "evidence": "17/17",
-      "seal": "6fe0db347b2dd246c84ae45e4fa438f567b1f89735ef14304a55b250d0c185cb"
+      "seal": "d9ec23f85b613a302130d9e0baf3a8737692f14a7c66db29a36c44386c3b5b43"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 11,
     "accessibility_violations": 0
   },
-  "seal": "3fa573dc1b75cb0a3815ffd615891eea1df01e8ee36ec73c55e65ffacd5d36c6"
+  "seal": "863af5780816be28399cbe8ac58c99ee4da2ac0d065647b71e833192b2054fee"
 }

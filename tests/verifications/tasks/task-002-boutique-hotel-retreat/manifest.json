@@ -26,16 +26,16 @@
     "title": "Casa Lumen Boutique Retreat complete site from PRD",
     "summary": "Design stock boutique hotel microsite with rooms, neighborhood guide, journal, and visit inquiry.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T10:10:29.727695Z",
-    "sealed_at": "2026-12-16T10:10:29.727695Z"
+    "revision": 2,
+    "created_at": "2026-12-16T11:45:05.270202Z",
+    "sealed_at": "2026-12-16T11:45:05.270202Z"
   },
   "project": {
     "name": "Casa Lumen Boutique Retreat",
     "path": "w0003-boutique-hotel-retreat",
     "branch": "devv",
-    "commit": "c8912e239fa3375351009c0ce0802d64d5884cc0",
-    "task_file": "tasks/002-implement-site-from-prd.md"
+    "commit": "2185fb340b38637a994ed780a728247101204860",
+    "task_file": "tasks/003-unique-original-redesign.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4f2662f88836b25309c0139ae8a29c111fd9a2db6e79eccdd3a6d16f493d33db",
-      "bytes": 294853
+      "sha256": "c5be4c71511ddae5ad030efabaa07e0bf8bb519c583f98b31bb493d30abab9b5",
+      "bytes": 282837
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "0ca793ae65e4192fe062de721036961661aafb21b38bd3b8110b0dbe9541764a",
-      "bytes": 210746
+      "sha256": "1a169176eda5ce78e544e7cff22a1f9694c615f0f6b77a62eb446114580e1d4f",
+      "bytes": 194711
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/rooms.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bc70f732bf74b38923087973e23284f875bcb832cbbe63500080f270289af12e",
-      "bytes": 193001
+      "sha256": "ce1cd50276ca87210369f86152e1531dcdce7f6876a29926339062309c298714",
+      "bytes": 230440
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/rooms.html",
       "feature": "catalog",
@@ -150,17 +150,17 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "62d71c65f8a049907bf0d5cdaff5c1d74b9a3fcba2d5e2bbe43d14595130fc20",
-      "bytes": 177921
+      "sha256": "c8e5c521d63f0fd4006708d733c2f3599417f51688411ce643f02ea699aaa1ba",
+      "bytes": 149596
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/rooms.html",
       "feature": "search",
-      "interaction": "Type \"Garden\" into search field",
+      "interaction": "Type \"Garden Suite\" into search field",
       "goal": "Search narrows the catalog to matching items and updates result count.",
       "intent": "The search bar gives immediate visible feedback.",
       "description": "Catalog after typing a query shows fewer matching cards and an updated result count.",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ad09eee72bea2bd633ce4fa3fa1fadbc5c227d8b306d635f8de63f0470f4a8fe",
-      "bytes": 119006
+      "sha256": "ce2f04a8c251732956bc9e564be102c20101d059e47dab17ab38e606600a96df",
+      "bytes": 94042
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/rooms.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "05c43ca680240dc825af158729e9c5d03313b010c0e5e07f6075fbae46687523",
-      "bytes": 118525
+      "sha256": "a1aab9e105240085684e000991e300f34c3fde9f2a183e17635606ea06d5f512",
+      "bytes": 139597
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/rooms.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fccc3f0156d2bbe0a8ca4d986ee3819f1523bdb20b69731119a8224217c08846",
-      "bytes": 85128
+      "sha256": "9991a8db82b1155aede2c7a289d511332a242fda7393e13aba1e5d746d1f0520",
+      "bytes": 78501
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/rooms.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e1ce4539afda22546ec0bafe81bfd3cd309596bdfc7398ccffb9f52c04be4f7b",
-      "bytes": 62091
+      "sha256": "5e690ea12baa6ed97707fabe9efdffe27c2b8899c693c1e2b0fd77d210d1d9fe",
+      "bytes": 47977
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/rooms.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "98a43fe4c067de44da8233b380b10a11da2492280582ba5ee3348b595dafb031",
-      "bytes": 45976
+      "sha256": "9e0f75e6bc43f77e35bc9ca9ba6900a346901db7833da8848055bcfd6036586e",
+      "bytes": 34807
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/rooms.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "833df68a6810a4aeea15a14c954e1181ddc95ba5fd0df45452bdd36f2032f3d8",
-      "bytes": 45681
+      "sha256": "a2990bb8f9336c9cf756ca46dc9b365c9d1c765a5e2e79f27415c45b0a5e78b0",
+      "bytes": 35312
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/rooms.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bc5b60187f6307469ce414fd0f9f26b7134e1a1eb39e5f48dd7d26e76fe15e4a",
-      "bytes": 194788
+      "sha256": "00381bcf46a4710cf5b3a7092f3a4e177e200606b0e9738e2997c966da58dac0",
+      "bytes": 232757
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/rooms/garden-suite.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f678d0894fe35443ae02bca9be41be45e9a77bb42cc57f6fea11e9da97fa2ed8",
-      "bytes": 190440
+      "sha256": "9bd7db6a301a8b2b98e191788ee2cf5c8a2e03ac85ea2a9bf160c2961dc9db6b",
+      "bytes": 169639
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/rooms/garden-suite.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f3e7bcb1602df49684af6721f544dc79af2ad4907b0a0787e4b3e63441cd498c",
-      "bytes": 156210
+      "sha256": "7e2d64db24d2011ccac4f39da52e654a9d12f34823ebc8eaa431a16e9ca00c8d",
+      "bytes": 133041
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8909aac03e9141d00e9e759904b7124c0d3a9daff611de48f8cdd2501222eb0e",
-      "bytes": 181741
+      "sha256": "05275108f01a5fc95ff24a17eb3c8a33fd4280ecee5263f951a302b4b5a9cfba",
+      "bytes": 152518
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/first-afternoon-walk.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ce84ef91d85ddb85d50ac35641ae70d64adbb48c9044b1f99123bc876c342291",
-      "bytes": 125434
+      "sha256": "a108e90fd331c013935c3b3903d7ad7279d081ce4bc9fc279f50d7e0c286b2c2",
+      "bytes": 114556
     },
     {
       "id": "neighborhood-desktop",
       "file": "16-neighborhood-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-neighborhood-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-neighborhood-desktop.jpg",
       "state": "desktop",
       "page": "/pages/neighborhood.html",
       "feature": "neighborhood",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "19aa50789aa361f6ce8f324f101c4d634e815629ee5720b53492eab17baa3df2",
-      "bytes": 139145
+      "sha256": "92ff01cb1d9cb84a62f8f46fecb6fa68a91e3d2117f02fb9a0f135351be3dc27",
+      "bytes": 125116
     },
     {
       "id": "visit-desktop",
       "file": "17-visit-desktop.jpg",
-      "relativePath": "screenshots/run-001/17-visit-desktop.jpg",
+      "relativePath": "screenshots/run-002/17-visit-desktop.jpg",
       "state": "desktop",
       "page": "/pages/visit.html",
       "feature": "visit",
@@ -410,20 +410,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "4ed9edf98aaa5be79d501036d8147f47573abbe7a30d647fd96ba2a00c2e1da3",
-      "bytes": 131974
+      "sha256": "c0e899e14c74588b224276c9d561c5594980198a534abf9606b5d3d667a490f1",
+      "bytes": 118174
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T10:10:29.727695Z",
-    "markdownSha256": "194bf386b15601d1a0f93b1b419549800d40b22f10fff6536e655d401c96fc36",
-    "pdfSha256": "858357b4e970a4aa1aec86e546c161b355fbe9a8eef926f3e4314f2ffcb50346",
-    "seal": "6fe0db347b2dd246c84ae45e4fa438f567b1f89735ef14304a55b250d0c185cb"
+    "runAt": "2026-12-16T11:45:05.270202Z",
+    "markdownSha256": "f51f99089c13dc749105431a521604962afe0bbb173bbd219f1d3d274dd0461f",
+    "pdfSha256": "e5a28a55bb974fce14bd08975c76f1580e64f7ae8282c049098338dd005cbbdc",
+    "seal": "d9ec23f85b613a302130d9e0baf3a8737692f14a7c66db29a36c44386c3b5b43"
   },
   "summary": {
     "total": 17,
@@ -442,11 +442,19 @@
       "runId": "run-001",
       "date": "2026-12-16T10:10:29.727695Z",
       "summary": "Initial sealed verification package with 17 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T11:45:05.270202Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 17 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "6fe0db347b2dd246c84ae45e4fa438f567b1f89735ef14304a55b250d0c185cb",
+    "digest": "d9ec23f85b613a302130d9e0baf3a8737692f14a7c66db29a36c44386c3b5b43",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
