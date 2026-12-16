@@ -3,7 +3,7 @@
 - Repository: `w0003-boutique-hotel-retreat`
 - Concept: Boutique hotel microsite
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Warm minimal soft sage
 
 ## 1. Product Summary
@@ -70,3 +70,6 @@ Warm minimal soft sage palette on a bone canvas, Fraunces display type, DM Sans 
 
 ## 13. Scaffold Status
 This repository contains the PRD, themed shell, placeholder routes, Docker files, and lifecycle scripts. Room data, content, interactions, and tests are intentionally deferred.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.
