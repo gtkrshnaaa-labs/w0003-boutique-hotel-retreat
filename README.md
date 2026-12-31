@@ -1,6 +1,6 @@
 # Casa Lumen Boutique Retreat
 
-[![Casa Lumen Boutique Retreat (W0003) - UI & Code Review](https://img.youtube.com/vi/AiQn1nSIgbE/maxresdefault.jpg)](https://youtu.be/AiQn1nSIgbE)
+[![Casa Lumen Boutique Retreat (W0003) - UI & Code Review](docs/youtube-preview.jpg)](https://youtu.be/AiQn1nSIgbE)
 
 Built and maintained by [gtkrshnaaa](https://github.com/gtkrshnaaa).
 
