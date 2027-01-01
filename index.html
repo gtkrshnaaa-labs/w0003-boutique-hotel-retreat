@@ -21,50 +21,51 @@
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
-    <main id="main-content" class="page-main" tabindex="-1">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__inner">
-          <div class="hero__copy">
-            <p class="eyebrow">Boutique retreat</p>
+    <main id="main-content" class="page-main cl-main" tabindex="-1">
+      <section class="cl-panorama" aria-labelledby="hero-title">
+        <div class="cl-panorama__frame">
+          <img src="assets/images/items/garden-suite.jpg" alt="Garden Suite" width="1280" height="720" decoding="async" />
+          <div class="cl-panorama__scrim"></div>
+          <div class="cl-panorama__overlay">
+            <p class="cl-kicker">Boutique retreat - Old Quarter</p>
             <h1 id="hero-title">A quiet stay with warm light and slow mornings.</h1>
-            <p class="lede">A small retreat in the old quarter with four distinct rooms, a shaded courtyard, and a short walk to the best local tables.</p>
-            <div class="hero__actions">
+            <div class="cl-panorama__actions">
               <a class="btn btn--primary" href="pages/rooms.html">Explore the rooms</a>
-              <a class="btn btn--ghost" href="pages/neighborhood.html">Around the house</a>
+              <a class="btn btn--ghost cl-ghost-inv" href="pages/neighborhood.html">Around the house</a>
             </div>
           </div>
-          <div class="hero__media" style="--tint: #edf0e5">
-            <img src="assets/images/items/garden-suite.jpg" alt="Garden Suite" width="720" height="720" decoding="async" />
-            <span class="badge">Most spacious</span>
-          </div>
         </div>
+        <dl class="cl-ledger">
+          <div><dt>Check-in</dt><dd>15:00 - 21:00</dd></div>
+          <div><dt>Breakfast</dt><dd>07:30 - 10:30</dd></div>
+          <div><dt>Rooms</dt><dd>Four quiet rooms</dd></div>
+          <div><dt>Concierge</dt><dd>08:00 - 21:00</dd></div>
+        </dl>
       </section>
 
-      <section class="section" aria-labelledby="featured-title">
-        <div class="section-heading">
+      <section class="cl-rooms" aria-labelledby="featured-title">
+        <div class="section-heading cl-head">
           <div>
-            <p class="eyebrow">Featured</p>
+            <p class="eyebrow">Featured rooms</p>
             <h2 id="featured-title">Start with three rooms.</h2>
           </div>
           <a class="text-link" href="pages/rooms.html">View all rooms</a>
         </div>
-        <div id="featured-grid" class="item-grid item-grid--three"></div>
+        <div id="featured-grid" class="item-grid cl-asymmetric"></div>
       </section>
 
-      <section class="story-band" aria-labelledby="story-title">
-        <div class="story-band__inner">
-          <div>
-            <p class="eyebrow">About the room list</p>
-            <h2 id="story-title">A house first, a hotel second.</h2>
-            <p>Casa Lumen was restored around its original courtyard and stone stairs. We kept the layout simple, added good beds and quiet doors, and left the rest to the neighborhood.</p>
-            <a class="text-link" href="pages/journal.html">Read the house journal</a>
-          </div>
-          <dl class="fact-row"><div><dt>Check-in</dt><dd>15:00 - 21:00</dd></div><div><dt>Breakfast</dt><dd>07:30 - 10:30</dd></div><div><dt>Rooms</dt><dd>Four quiet rooms</dd></div></dl>
+      <section class="cl-house-split" aria-labelledby="story-title">
+        <div class="cl-house-split__num">01</div>
+        <div class="cl-house-split__body">
+          <p class="eyebrow">About the house</p>
+          <h2 id="story-title">A house first, a hotel second.</h2>
+          <p>Casa Lumen was restored around its original courtyard and stone stairs. We kept the layout simple, added good beds and quiet doors, and left the rest to the neighborhood.</p>
+          <a class="text-link" href="pages/journal.html">Read the house journal</a>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="home-journal-title">
-        <div class="section-heading">
+      <section class="cl-journal" aria-labelledby="home-journal-title">
+        <div class="section-heading cl-head">
           <div>
             <p class="eyebrow">House notes</p>
             <h2 id="home-journal-title">Notes from the house and the street.</h2>
@@ -74,18 +75,13 @@
         <div id="journal-preview" class="journal-preview"></div>
       </section>
 
-      <section class="visit-band" aria-labelledby="visit-title">
-        <div class="visit-band__inner">
-          <div>
-            <p class="eyebrow">Visit</p>
-            <h2 id="visit-title">The old quarter is best seen on foot.</h2>
-            <p>Markets, coffee counters, and one very good bakery sit within a ten minute walk. We keep a hand-drawn map at the desk.</p>
-          </div>
-          <div class="visit-band__meta">
-            <div><span>Check-in</span><strong>From 15:00</strong></div><div><span>Concierge</span><strong>08:00 - 21:00</strong></div>
-            <a class="btn btn--primary btn--sm" href="pages/visit.html">Plan your stay</a>
-          </div>
+      <section class="cl-footer-cta" aria-labelledby="visit-title">
+        <div>
+          <p class="eyebrow">Visit</p>
+          <h2 id="visit-title">The old quarter is best seen on foot.</h2>
+          <p>Markets, coffee counters, and one very good bakery sit within a ten minute walk.</p>
         </div>
+        <a class="btn btn--primary" href="pages/visit.html">Plan your stay</a>
       </section>
     </main>
 

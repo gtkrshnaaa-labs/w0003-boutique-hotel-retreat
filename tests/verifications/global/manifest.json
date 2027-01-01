@@ -1,21 +1,21 @@
 {
   "project": "w0003-boutique-hotel-retreat",
   "designSystem": "default-monochrome-light",
-  "generatedAt": "2027-01-01T08:17:38.871Z",
+  "generatedAt": "2027-01-01T12:28:25.818Z",
   "screenshots": [
     {
       "id": "01",
       "file": "screenshots/w0003-boutique-hotel-retreat/01-home-hero-desktop.jpg",
       "label": "Home Hero (Desktop 1440x900)",
-      "bytes": 112044,
-      "sha256": "1929fca9b795ee74beae337294c47d8ff9829bb0c28199ae36bdf778cd103109"
+      "bytes": 120363,
+      "sha256": "e8c8e786e16a391e487289d61784601d3c90f0eaff90423b51e0fad1c428a2da"
     },
     {
       "id": "02",
       "file": "screenshots/w0003-boutique-hotel-retreat/02-home-full-desktop.jpg",
       "label": "Home Full Page (Desktop)",
-      "bytes": 451951,
-      "sha256": "e642bfc114453ab3bb9775947b382e89b741f28ebe4b7281a2941473fb03b1b1"
+      "bytes": 446432,
+      "sha256": "2b62dc34ee209fdfcf50332d191d66212163c65098352b5a99395f588f087658"
     },
     {
       "id": "03",
@@ -49,15 +49,15 @@
       "id": "07",
       "file": "screenshots/w0003-boutique-hotel-retreat/08-home-hero-mobile.jpg",
       "label": "Home Hero (Mobile 390x844)",
-      "bytes": 55213,
-      "sha256": "a4b2b44acc7caefaf11eb310f5749f02b5a0b498e1ba82e3c49fa79803430a0c"
+      "bytes": 45769,
+      "sha256": "095fde6b3bafd3468dc8eaee214286f1d723aa53d3d3db88e3c1fae5379d6085"
     },
     {
       "id": "08",
       "file": "screenshots/w0003-boutique-hotel-retreat/09-home-full-mobile.jpg",
       "label": "Home Full Page (Mobile)",
-      "bytes": 314156,
-      "sha256": "dd8542c9723861ab17d35911b6b8dedc9d70e2c6d4aa3b0058f04aee3df6e76b"
+      "bytes": 267600,
+      "sha256": "eabbfaecace2b763752b202832caf388872603db45a1f9c6f02c5badf24975b9"
     }
   ],
   "browserErrors": []
