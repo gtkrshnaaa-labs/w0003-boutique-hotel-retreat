@@ -15,7 +15,7 @@
       "Loop back past the small park and take the stone steps by the bakery. You will reach the courtyard in under an hour, which is exactly the right pace for an arrival day."
     ],
     "related": "garden-suite",
-    "image": "assets/images/items/garden-suite.png"
+    "image": "assets/images/items/garden-suite.jpg"
   },
   {
     "slug": "breakfast-at-casa-lumen",
@@ -30,7 +30,7 @@
       "If you are leaving early for a train, tell us the night before and we will leave a packed basket by the door."
     ],
     "related": "terrace-room",
-    "image": "assets/images/items/terrace-room.png"
+    "image": "assets/images/items/terrace-room.jpg"
   },
   {
     "slug": "plazas-and-bakeries",
@@ -45,7 +45,7 @@
       "Stop at the bakery on Calle del Horno for a second pastry or take it back to the garden. The walk is mostly flat and takes about twenty minutes without stops."
     ],
     "related": "courtyard-room",
-    "image": "assets/images/items/courtyard-room.png"
+    "image": "assets/images/items/courtyard-room.jpg"
   },
   {
     "slug": "how-we-restored-the-house",
@@ -60,7 +60,7 @@
       "The courtyard needed drainage and shade before anything else. Everything else followed around the trees."
     ],
     "related": "stone-room",
-    "image": "assets/images/items/stone-room.png"
+    "image": "assets/images/items/stone-room.jpg"
   }
 ];
 })(window.CasaLumenApp = window.CasaLumenApp || {});

@@ -19,8 +19,8 @@
       "2 guests",
       "Garden terrace"
     ],
-    "tint": "#edf0e5",
-    "image": "assets/images/items/garden-suite.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/garden-suite.jpg",
     "facts": [
       [
         "Size",
@@ -76,8 +76,8 @@
       "2 guests",
       "Courtyard"
     ],
-    "tint": "#f0ebdf",
-    "image": "assets/images/items/courtyard-room.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/courtyard-room.jpg",
     "facts": [
       [
         "Size",
@@ -133,8 +133,8 @@
       "2 guests",
       "Street and roofline"
     ],
-    "tint": "#eee8db",
-    "image": "assets/images/items/loft-room.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/loft-room.jpg",
     "facts": [
       [
         "Size",
@@ -190,8 +190,8 @@
       "2 guests",
       "Garden terrace"
     ],
-    "tint": "#e9efe3",
-    "image": "assets/images/items/terrace-room.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/terrace-room.jpg",
     "facts": [
       [
         "Size",
@@ -247,8 +247,8 @@
       "2 guests",
       "Street"
     ],
-    "tint": "#efe7d9",
-    "image": "assets/images/items/attic-double.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/attic-double.jpg",
     "facts": [
       [
         "Size",
@@ -304,8 +304,8 @@
       "2 guests",
       "Courtyard"
     ],
-    "tint": "#ede8dc",
-    "image": "assets/images/items/stone-room.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/stone-room.jpg",
     "facts": [
       [
         "Size",
@@ -361,8 +361,8 @@
       "2 guests",
       "Garden"
     ],
-    "tint": "#eaf0e2",
-    "image": "assets/images/items/reading-room.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/reading-room.jpg",
     "facts": [
       [
         "Size",
@@ -418,8 +418,8 @@
       "4 guests",
       "Street"
     ],
-    "tint": "#eee9db",
-    "image": "assets/images/items/family-loft.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/family-loft.jpg",
     "facts": [
       [
         "Size",

@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-16T11:45:06.123907Z",
-  "project": "Casa Lumen Boutique Retreat",
-  "packages": [
+  "project": "w0003-boutique-hotel-retreat",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T08:17:38.871Z",
+  "screenshots": [
     {
-      "id": "task-002-boutique-hotel-retreat",
-      "path": "tasks/task-002-boutique-hotel-retreat",
-      "revision": 2,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "d9ec23f85b613a302130d9e0baf3a8737692f14a7c66db29a36c44386c3b5b43"
+      "id": "01",
+      "file": "screenshots/w0003-boutique-hotel-retreat/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 112044,
+      "sha256": "1929fca9b795ee74beae337294c47d8ff9829bb0c28199ae36bdf778cd103109"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0003-boutique-hotel-retreat/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 451951,
+      "sha256": "e642bfc114453ab3bb9775947b382e89b741f28ebe4b7281a2941473fb03b1b1"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0003-boutique-hotel-retreat/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/rooms.html)",
+      "bytes": 238591,
+      "sha256": "3a6d54e331364a119a2bab569e06199ee70abc907ff8c6444a333a801da8e1cf"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0003-boutique-hotel-retreat/05-detail-desktop.jpg",
+      "label": "Item Detail (Garden Suite)",
+      "bytes": 320994,
+      "sha256": "3920e63db63cae52693d632e770ab8b580be7c8c64cd492814a66a9a3d546fa1"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0003-boutique-hotel-retreat/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 364693,
+      "sha256": "70bd8d93e21516fd60314f6ddcbc2857fa1d253a1d30f71f7e63a337b27892a9"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0003-boutique-hotel-retreat/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/first-afternoon-walk.html)",
+      "bytes": 180318,
+      "sha256": "162c58506b28adf8b2d28ce7df5c70fb681a8ba354ea69982387fa8c61a43659"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0003-boutique-hotel-retreat/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 55213,
+      "sha256": "a4b2b44acc7caefaf11eb310f5749f02b5a0b498e1ba82e3c49fa79803430a0c"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0003-boutique-hotel-retreat/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 314156,
+      "sha256": "dd8542c9723861ab17d35911b6b8dedc9d70e2c6d4aa3b0058f04aee3df6e76b"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 11,
-    "tests_total": 11,
-    "accessibility_violations": 0
-  },
-  "seal": "863af5780816be28399cbe8ac58c99ee4da2ac0d065647b71e833192b2054fee"
+  "browserErrors": []
 }
